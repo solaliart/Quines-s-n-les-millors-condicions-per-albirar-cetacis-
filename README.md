@@ -57,3 +57,9 @@ Per refer els textos emergents dels gràfics de vent i onatge, afegeix una colum
 
 - **Codi R:** la llicència MIT està prevista per als dos scripts d'R. Fins que no s'afegeixi el fitxer `LICENSE`, el repositori no declara una llicència oberta per al codi.
 - **Dades CETUS:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Cal citar la font, enllaçar la llicència i indicar els canvis si es comparteixen les dades o les taules derivades de CETUS per a ús no comercial. Aquesta llicència no es transforma en MIT. Les dades NOAA es regeixen pels termes dels seus productes, enllaçats més amunt.
+
+## Ús de la IA
+
+Vaig fer servir IA generativa per corregir, millorar i depurar els dos scripts d'R: el primer combina les dades de CETUS amb les de temperatura i clorofil·la-a, i el segon genera els CSV dels gràfics. També li vaig demanar una revisió dels gràfics i de les fonts, i un esborrany d'aquest README.
+
+Jo vaig plantejar la pregunta del projecte, vaig generar i executar els scripts a RStudio i vaig muntar els gràfics a Flourish. I tot el diseny a Canva. 
